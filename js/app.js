@@ -119,7 +119,7 @@
             <p>${onlyFavorites ? "המתכונים שסימנת בלב" : 'בישול באש חיה – פשוט, מדויק, טעים'}</p>
             ${onlyFavorites ? "" : `<p class="byline" dir="ltr">YAKIR DAVID</p>`}
           </div>
-          ${onlyFavorites ? "" : `<figure class="hero-photo"><img src="images/cover.jpg" alt="טאבון עם אש חיה ובצק בפנים" width="773" height="795"></figure>`}
+          ${onlyFavorites ? "" : `<figure class="hero-photo"><img src="images/cover.jpg" alt="טאבון עם אש חיה ובצק בפנים" width="749" height="770"></figure>`}
         </section>
         <div class="search">
           ${icons.search}

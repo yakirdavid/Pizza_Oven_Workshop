@@ -126,12 +126,11 @@ main { outline: none; }
   background: var(--surface);
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow);
-  transform: rotate(-3deg);
 }
 .hero-photo img {
   width: 100%;
   height: auto;
-  aspect-ratio: 773 / 795;
+  aspect-ratio: 749 / 770;
   object-fit: cover;
   border-radius: 8px;
 }
