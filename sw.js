@@ -2,7 +2,7 @@
 // Other sites on the same github.io origin share the cache storage, so only
 // caches with our own prefix are removed.
 // Bump VERSION when changing app files so old caches are cleared.
-const VERSION = "v3";
+const VERSION = "v4";
 const CACHE = `taboon-${VERSION}`;
 const SHELL = [
   "./",
